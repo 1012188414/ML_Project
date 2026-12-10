@@ -1,0 +1,11 @@
+data/images/
+data/cache/
+data/cache_smoke/
+data/*.csv
+weights/
+results/features/
+results/predictions/
+results_smoke/
+__pycache__/
+*.pyc
+.DS_Store
